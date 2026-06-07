@@ -1,0 +1,6 @@
+{
+  "name": "TinyTiffin",
+  "description": "Healthy food subscriptions for school kids with playful Disney-Duolingo-inspired interactive dashboards, an educational lunch builder game, parent portal, allergen controls, and an AI Tiffin Buddy chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
